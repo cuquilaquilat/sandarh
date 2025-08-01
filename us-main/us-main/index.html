@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's, My Love!</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Envelope Section -->
+        <div class="envelope-wrapper">
+            <div class="envelope" id="envelope">
+                <div class="flap"></div>
+                <div class="body"></div>
+                <p class="open-text">Click to Open 💌</p>
+            </div>
+        </div>
+
+        <!-- Love Story Section (Initially Hidden) -->
+        <div class="story hidden" id="story">
+            <h1>Happy Valentine's, My Love! 💖</h1>
+            <p class="intro">Every moment with you is magical. Swipe through our favorite memories! ❤️</p>
+
+            <!-- Swipeable Image Gallery -->
+            <div class="slider-container">
+                <div class="slider">
+                    <img src="images/us.jpeg" class="slide" alt="Memory 1">
+                    <img src="images/uss.jpg" class="slide" alt="Memory 2">
+                    <img src="images/usss.jpg" class="slide" alt="Memory 3">
+                    <img src="images/ussss.jpg" class="slide" alt="Memory 4">
+                    <img src="images/usssss.JPG" class="slide" alt="Memory 5">
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <button class="prev-btn" onclick="prevSlide()">❮</button>
+            <button class="next-btn" onclick="nextSlide()">❯</button>
+
+            <!-- Question Box -->
+            <div class="question-box">
+                <p>"Bembang Us"?</p>
+                <button class="yes-btn" id="yes-btn" onclick="onYesClick()">Yes</button>
+                <button class="no-btn" id="no-btn" onclick="onNoClick()">No</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
